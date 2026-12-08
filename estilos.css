@@ -1,0 +1,470 @@
+
+/* FORMATO DEL ENCABEZADO */
+
+header {
+    background-color: #17212f;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* Título principal */
+
+header h1 {
+    color: white;
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Texto descriptivo del encabezado */
+
+header p {
+    color: white;
+    font-size: 24px;
+}
+
+/* Enlaces del menú de navegación */
+
+header nav a {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+
+body 
+{
+    background-color: rgb(114, 113, 107);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: black;
+    font-size: 40px;
+}
+
+p {
+    color: black;
+    font-size: 20px;
+}
+
+main{
+    
+ h2 { font-size: 30px;
+    }
+ background-color: rgb(142, 142, 135);
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    }
+
+
+/* FORMATO DE LA TABLA DE PRODUCTOS */
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+caption {
+    font-size: 22px;
+    font-weight: bold;
+    color: #17212f;
+    padding: 15px;
+}
+
+
+th {
+    background-color: #26384d;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+
+td {
+    padding: 12px;
+    border: 1px solid #dddddd;
+    text-align: center;
+    color: #333333;
+}
+
+
+th {
+    border: 1px solid #dddddd;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f4f7;
+}
+
+
+tbody tr:hover {
+    background-color: #dbeafe;
+}
+
+
+td:last-child {
+    color: #166534;
+    font-weight: bold;
+}
+
+/* Adaptación  móviles */
+@media screen and (max-width: 768px) {
+
+    th, td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    caption {
+        font-size: 18px;
+    }
+}
+
+#productos {
+    background-color: #e4e2d5;
+}
+
+
+/* FORMATO DEL FORMULARIO DE CONTACTO */
+
+#contacto form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Etiquetas de cada campo */
+
+#contacto label {
+    display: block;
+    font-weight: bold;
+    color: #333333;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+/* Campos de entrada de datos */
+
+#contacto input,
+#contacto textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Campo de mensaje */
+
+#contacto textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Botón de envío */
+
+#contacto button {
+    background-color: #26384d;
+    color: white;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Efecto al pasar el cursor sobre el botón */
+
+#contacto button:hover {
+    background-color: #405a78;
+}
+
+/* Configuración general */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Encabezado */
+
+header {
+    background-color: #17212f;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* Menú de navegación */
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Contenido principal */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #17212f;
+    text-align: center;
+}
+
+/* Imagen de presentación */
+
+.imagen-presentacion {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* Tabla de productos */
+
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+caption {
+    padding: 10px;
+    font-weight: bold;
+}
+
+th, td {
+    border: 1px solid #dddddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #26384d;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tbody tr:hover {
+    background-color: #e5eaf0;
+}
+
+/* Sección multimedia */
+
+.video-presentacion {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* Formulario de contacto */
+
+form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background-color: #26384d;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #405a78;
+}
+
+#resultado {
+    color: #166534;
+    font-weight: bold;
+}
+
+/* Accesibilidad mediante teclado */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+video:focus-visible {
+    outline: 3px solid #e69b19;
+    outline-offset: 3px;
+}
+
+/* Pie de página */
+
+footer {
+    background-color: #17212f;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer a {
+    display: inline-block;
+    margin: 8px 12px;
+}
+
+/* Diseño responsivo para tabletas y celulares */
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+/* Preferencias de accesibilidad */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* Tamaño del encabezado en dispositivos móviles */
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header p {
+        font-size: 18px;
+    }
+
+    header nav a {
+        font-size: 16px;
+    }
+}

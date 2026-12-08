@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-12">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Modanova360</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1>Modanova360</h1>
+
+    <p>Tu estilo, tu esencia, tu mundo</p>
+
+    <nav aria-label="Menú principal">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#multimedia">Multimedia</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+</header>
+<main>
+
+    <!-- menu presentación -->
+
+    <section id="inicio">
+        
+
+        <h2>Bienvenidos a Modanova360</h2>
+ 
+        <img src="imagenes/moda.jpg"
+             alt="Colección de ropa casual y urbana"
+             class="imagen-presentacion">
+
+             
+        <p>
+            Modanova360 es una empresa dedicada
+            a la comercialización de ropa casual y urbana.
+
+
+            
+        </p>
+         <p>
+             
+            Nuestro objetivo es ofrecer prendas de calidad,
+            accesibles y modernas que permitan a nuestros
+            clientes expresar su personalidad y disfrutar
+            de una experiencia de compra satisfactoria.
+        </p>
+
+    </section> 
+
+   <!-- Menu productos -->
+
+     <section id="productos">
+
+    <h2>NUESTROS PRODUCTOS</h2>
+
+    <div class="tabla-contenedor">
+
+        <table>
+
+            <caption>CATALOGO</caption>
+
+            <thead>
+                <tr>
+                    <th scope="col">Producto</th>
+                    <th scope="col">Descripción</th>
+                    <th scope="col">Precio (MXN)</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Playera</td>
+                    <td>Playera de algodón</td>
+                    <td>$250.00</td>
+                </tr>
+
+                <tr>
+                    <td>Sudadera</td>
+                    <td>Sudadera estilo urbano</td>
+                    <td>$550.00</td>
+                </tr>
+
+                <tr>
+                    <td>Pantalón</td>
+                    <td>Pantalón de mezclilla</td>
+                    <td>$650.00</td>
+                </tr>
+
+                <tr>
+                    <td>Gorra</td>
+                    <td>Gorra ajustable</td>
+                    <td>$180.00</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<!-- menu multimedia -->
+
+<section id="multimedia">
+
+    <h2>CONOCE NUESTRO ESTILO</h2>
+
+    <p>
+        Descubre las tendencias de moda urbana
+        y conoce nuestra propuesta de estilo.
+    </p>
+
+    <video controls preload="metadata"
+           class="video-presentacion">
+
+        <source src="videos/promocional.mp4"
+                type="video/mp4">
+
+        Tu navegador no admite la reproducción de videos.
+
+    </video>
+
+</section>
+
+<!-- menu contacto -->
+
+<section id="contacto">
+
+    <h2>CONCATANOS</h2>
+
+    <p>Completa el formulario para solicitar información.</p>
+
+    <form id="formulario-contacto" method="post">
+
+        <label for="nombre">Nombre completo:</label>
+
+        <input type="text"
+               id="nombre"
+               name="nombre"
+               placeholder="Escribe tu nombre"
+               autocomplete="name"
+               minlength="3"
+               maxlength="80"
+               required>
+
+        <label for="correo">Correo electrónico:</label>
+
+        <input type="email"
+               id="correo"
+               name="correo"
+               placeholder="ejemplo@correo.com"
+               autocomplete="email"
+               required>
+
+        <label for="mensaje">Mensaje:</label>
+
+        <textarea id="mensaje"
+                  name="mensaje"
+                  rows="5"
+                  minlength="10"
+                  maxlength="500"
+                  placeholder="Escribe tu mensaje"
+                  required></textarea>
+
+        <button type="submit">
+            Enviar mensaje
+        </button>
+
+        <p id="resultado" role="status"></p>
+
+    </form>
+
+</section>
+
+<!-- Pie de página -->
+
+<footer>
+
+    <p>
+        &copy; 2026 Modanova360.
+        Todos los derechos reservados.
+    </p>
+
+    <nav aria-label="Redes sociales">
+
+        <a href="https://www.facebook.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+            Facebook
+        </a>
+
+        <a href="https://www.instagram.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+            Instagram
+        </a>
+
+        <a href="https://www.whatsapp.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+            WhatsApp
+        </a>
+
+    </nav>
+
+</footer>
+
+</main>
+
+</main>    
+
+</body>
+
+</html>
